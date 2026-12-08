@@ -81,3 +81,4 @@ def update_income(income_id:int,db:Session = Depends(get_db),current_user = Depe
     return {
         'message': 'Deleted Successfully'
     }
+    

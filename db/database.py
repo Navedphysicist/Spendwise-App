@@ -5,11 +5,11 @@ from sqlalchemy.ext.declarative import declarative_base
 
 # Create Engine => Database
 
-DATABASE_URL = 'sqlite:///./spendwise_app.db'
+DATABASE_URL = 'sqlite:///./budget_buddy.db'
 
 engine  = create_engine(DATABASE_URL,connect_args={'check_same_thread':False})
 
-# Session =>  Python + Sqlite queries => Database
+# Session =>  Python  => Database
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
@@ -24,3 +24,5 @@ def get_db():
         yield db
     finally:
         db.close()
+
+
