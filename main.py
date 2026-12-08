@@ -17,8 +17,6 @@ app.include_router(income.router)
 app.include_router(expense.router)
 
 
-
-
 Base.metadata.create_all(bind=engine)
 
 
